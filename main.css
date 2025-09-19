@@ -1,0 +1,68 @@
+﻿
+body {
+  font-family: "Helvetica";
+  background-color: #f5f5f5;
+  color: #000000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}.container {
+  padding: 0 40px;
+  margin-left: 80px;
+}
+
+.header {
+  margin: 80px 0;
+}
+
+
+
+
+  /* Свойства ссылок */
+a {
+  display: block;
+  text-decoration:none;
+  margin-bottom: 1.2em;
+  position: relative;
+}
+
+ 
+ /* Что делать при наведении на аву*/
+
+.photo {
+            width: 270px; /* Исходный размер картинки */
+            transition: transform 0.3s ease; /* Плавный переход при увеличении */
+        }
+
+        .photo:hover {
+            transform: scale(2); /* Увеличение в два раза при наведении */
+        }
+
+
+  /* Свойства фотографии*/
+
+.photo {
+  border-radius: 100px;
+  /* Радиус скругления */
+  border: 3px solid transparent;
+  /* Параметры рамки */
+  box-shadow: 0 4px 15px 0px rgba(0, 0, 0, 0.52);
+  object-fit: cover;
+}
+
+  /* Эффект наведения на картинку */
+.photo:hover {
+  border: 3px solid #fcff00;
+}
+
+/* Свойства кнопки*/
+
+#showDateTime {
+    background-color: blue;      /* Фон кнопки синего цвета */
+    color: red;                  /* Надпись красная */
+    font-size: 24px;             /* Размер шрифта 24 пикселя */
+    padding: 10px 20px;          /* Внутренние отступы */
+    border-radius: 5px;          /* Закругленные края */
+    cursor: pointer;             /* Курсор меняет форму при наведении */
+}
